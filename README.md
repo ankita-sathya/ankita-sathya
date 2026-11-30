@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Ankita Sathyanarayanan
 
-<!--
-**ankita-sathya/ankita-sathya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Test Automation & AI Lead (Munich) - automotive infotainment, ISTQB CTFL 4.0, AUTOSAR ARXML / VLAN 73 ECU simulation, OpenCV HMI vision and agentic AI QA.
 
-Here are some ideas to get you started:
+<!-- PROJECTS:START -->
+### Projects (2/50) - Automotive Test Automation & AI QA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**AI Risk-Based Testing**
+
+| # | Repository | Live Trial |
+|---|---|---|
+| 01 | [e5-diff-to-test-planner](https://github.com/ankita-sathya/e5-diff-to-test-planner) - AI risk-based test selection engine mapping Git diffs and defect text to ranked regression tests. | [Open](https://ankita-sathya.github.io/e5-diff-to-test-planner/) |
+
+**Agentic AI QA**
+
+| # | Repository | Live Trial |
+|---|---|---|
+| 03 | [autonomous-bug-reproducer-agent](https://github.com/ankita-sathya/autonomous-bug-reproducer-agent) - Agentic workflow reading a failure log, isolating triggering VLAN 73 UDP sequences, and generating a minimal reproducer. | [Open](https://ankita-sathya.github.io/autonomous-bug-reproducer-agent/) |
+
+<!-- PROJECTS:END -->
